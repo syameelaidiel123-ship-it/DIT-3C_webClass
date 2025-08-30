@@ -1,0 +1,231 @@
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+    min-height: 100vh;
+}
+header {
+    background: linear-gradient(90deg, #0078D7 60%, #ff6a88 100%);
+    color: white;
+    padding: 40px 20px 30px 20px;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 4px 16px rgba(0,120,215,0.15);
+    text-align: center;
+    position: relative;
+}
+header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -10px;
+    height: 20px;
+    background: url('https://svgshare.com/i/13rA.svg') repeat-x;
+    opacity: 0.2;
+}
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.7em;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px #0078D744;
+}
+header p {
+    font-size: 1.2em;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+}
+section {
+    margin: 40px auto 0 auto;
+    max-width: 1100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.card {
+    background: linear-gradient(135deg, #fff 60%, #fbc2eb 100%);
+    padding: 30px 25px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    flex: 1 1 260px;
+    min-width: 260px;
+    max-width: 350px;
+    transition: transform 0.2s;
+    position: relative;
+    overflow: hidden;
+}
+.card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 8px 24px rgba(0,120,215,0.18);
+}
+.card h2 {
+    margin-top: 0;
+    color: #ff6a88;
+    font-size: 1.4em;
+    border-bottom: 2px solid #e0eafc;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+    text-shadow: 1px 1px 4px #a6c1ee44;
+}
+.card ul {
+    padding-left: 18px;
+}
+.card a {
+    color: #0078D7;
+    text-decoration: none;
+    transition: color 0.2s;
+    font-weight: bold;
+}
+.card a:hover {
+    color: #ff6a88;
+    text-decoration: underline;
+}
+.upload-section {
+    background: linear-gradient(135deg, #f8fafc 60%, #a6c1ee 100%);
+    border: 2px dashed #ff6a88;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    margin-top: 10px;
+    box-shadow: 0 2px 8px rgba(255,106,136,0.08);
+}
+.upload-section input[type="file"] {
+    margin: 10px 0;
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid #e0eafc;
+    background: #fff;
+    width: 90%;
+}
+.upload-section button {
+    background: linear-gradient(90deg, #0078D7 60%, #ff6a88 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,120,215,0.10);
+}
+.upload-section button:hover {
+    background: linear-gradient(90deg, #ff6a88 60%, #0078D7 100%);
+}
+.gallery-section {
+    margin: 60px auto 0 auto;
+    max-width: 1100px;
+    background: linear-gradient(135deg, #a6c1ee 0%, #fbc2eb 100%);
+    border-radius: 24px;
+    box-shadow: 0 4px 16px rgba(255,106,136,0.10);
+    padding: 30px 20px;
+}
+.gallery-section h2 {
+    text-align: center;
+    color: #0078D7;
+    font-size: 2em;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 8px #ff6a8844;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 18px;
+}
+.gallery-item {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(135deg, #fff 60%, #fbc2eb 100%);
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,120,215,0.10);
+    padding: 8px;
+    transition: box-shadow 0.2s;
+}
+.gallery-item:hover {
+    box-shadow: 0 8px 24px rgba(255,106,136,0.18);
+}
+.gallery img {
+    max-width: 120px;
+    max-height: 120px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,120,215,0.10);
+    object-fit: cover;
+    border: 3px solid #ff6a88;
+    background: #fff;
+    cursor: pointer;
+}
+.delete-btn {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background: linear-gradient(135deg, #ff6a88 60%, #0078D7 100%);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    font-size: 1.1em;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    transition: background 0.2s;
+}
+.delete-btn:hover {
+    background: linear-gradient(90deg, #0078D7 60%, #ff6a88 100%);
+}
+.view-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0; top: 0; width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+.view-modal-content {
+    background: linear-gradient(135deg, #fbc2eb 60%, #a6c1ee 100%);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 4px 24px rgba(0,120,215,0.18);
+    text-align: center;
+    max-width: 90vw;
+    max-height: 90vh;
+    animation: popin 0.3s;
+}
+@keyframes popin {
+    0% { transform: scale(0.7); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+.view-modal img {
+    max-width: 80vw;
+    max-height: 70vh;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px #0078D744;
+}
+.close-modal-btn {
+    background: linear-gradient(90deg, #ff6a88 60%, #0078D7 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+    font-weight: bold;
+}
+.close-modal-btn:hover {
+    background: linear-gradient(90deg, #0078D7 60%, #ff6a88 100%);
+}
+@media (max-width: 900px) {
+    section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .gallery-section {
+        padding: 20px 5px;
+    }
+}
